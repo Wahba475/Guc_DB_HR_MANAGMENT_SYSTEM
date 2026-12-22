@@ -2,12 +2,12 @@ const sql = require("mssql");
 require('dotenv').config();
 
 const config = {
-  user: "wahba",
-  password: "1234",
-  server: "localhost",
-  database: "University_HR_ManagementSystem",
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  server: process.env.DB_SERVER,
+  database: process.env.DB_DATABASE,
   options: {
-    instanceName: "SQLEXPRESS02",
+    instanceName: process.env.DB_INSTANCE,
     trustServerCertificate: true,
     enableArithAbort: true,
   },
